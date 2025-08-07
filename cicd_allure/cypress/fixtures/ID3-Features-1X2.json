@@ -1,0 +1,238 @@
+{
+  "tests": [
+    {
+      "Id": 0,
+      "basenumbers": "304420",
+      "labourOperationNumbers": "30442019",
+      "id": "4ad7302e-f359-4708-9d75-6dd6d8a82e44",
+      "version": 1,
+      "basenumberIdentifier": "304420",
+      "activityIdentifier": "19",
+      "description": "Rear bonded rubber bush | Rear axle | Removing and installing",
+      "deviations": {
+        "SIDE": "-",
+        "INFO": "-",
+        "EIBO1": "Rear axle",
+        "ML": "-",
+        "EIBO2": "-"
+      },
+      "afterSalesNumber": "3442"
+    },
+    {
+      "Id": 1,
+      "Type": "SubLO",
+      "labourOperationNumbers": "30442019",
+      "SubLOLength": 276,
+      "subLopId": "649a2e20471ea105f9dbc54e",
+      "quantity": 0,
+      "basenumberIdentifier": "7000",
+      "activityIdentifier": "99",
+      "connectionCode": "-",
+      "equipment": "-",
+      "deviation": {
+        "INFORMATION": "-",
+        "SIDE": "-",
+        "ML": "-",
+        "EIBO1": "-",
+        "EIBO2": "-"
+      },
+      "description": "Set-up and prep., general | ."
+    },
+    {
+      "Id": 2,
+      "Type": "CalculateWorkTimeForOneLO",
+      "basenumbers": "304420",
+      "labourOperationNumbers": "30442019",
+      "workTime": 832,
+      "effectiveWorkTime": 832,
+      "labourOperations": [
+        {
+          "id": "4ad7302e-f359-4708-9d75-6dd6d8a82e44",
+          "version": 1,
+          "workTime": 832,
+          "effectiveWorkTime": 832
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Type": "searchLabourOperations",
+      "labourOperationNumbers": "30442019",
+      "afterSalesNumberinput": "3442",
+      "description": "Rear",
+      "id": "4ad7302e-f359-4708-9d75-6dd6d8a82e44",
+      "version": 1,
+      "number": "30442019",
+      "afterSalesNumber": "3442",
+      "plainDescription": "Rear bonded rubber bush Removing and installing"
+    },
+    {
+      "Id": 4,
+      "Type": "FindMatches",
+      "labourOperationNumbers": "30442019",
+      "id": "4ad7302e-f359-4708-9d75-6dd6d8a82e44",
+      "version": 1,
+      "description": "Rear bonded rubber bush | Rear axle | Removing and installing",
+      "deviation": {
+        "SIDE": "-",
+        "INFO": "-",
+        "EIBO1": "Rear axle",
+        "ML": "-",
+        "EIBO2": "-"
+      },
+      "engines": [
+        "EBJC",
+        "EBJD",
+        "EDCA",
+        "EBPA",
+        "EDCC",
+        "EBNA",
+        "EBJA"
+      ],
+      "transmissions": [
+        "UYY",
+        "UNP",
+        "TPG",
+        "UMF",
+        "UMG",
+        "THX",
+        "UYX"
+      ],
+      "features": [],
+      "rearaxles": []
+    },
+    {
+      "Id": 5,
+      "Type": "LODescription",
+      "labourOperationNumbers": "30442019",
+      "id": "4ad7302e-f359-4708-9d75-6dd6d8a82e44",
+      "version": 1,
+      "descriptions": [
+        {
+          "description": "뒤쪽 강체 접합 고무 부싱 | 뒤차축 | 탈장착",
+          "locale": "ko-KR"
+        },
+        {
+          "description": "Gumeno-metalni ležaj straga | Stražnja osovina | demontaža i montaža",
+          "locale": "hr-HR"
+        },
+        {
+          "description": "Gummimetalllager hinten | 239 | 19",
+          "locale": "bt-BR"
+        },
+        {
+          "description": "Achterste rubbermetaallager | Achteras | uit- en inbouwen",
+          "locale": "nl-NL"
+        },
+        {
+          "description": "Gummimetalllager hinten | 239 | 19",
+          "locale": "lv-LV"
+        },
+        {
+          "description": "Gummimetalllager hinten | 239 | 19",
+          "locale": "ru-RU"
+        },
+        {
+          "description": "Gummimetalllager hinten | 239 | 19",
+          "locale": "sl-SL"
+        },
+        {
+          "description": "Hátsó szilentblokk | Hátsótengely | Ki- és beszerelés",
+          "locale": "hu-HU"
+        },
+        {
+          "description": "Mancal de metal e borracha traseiro | Eixo traseiro | remover e instalar",
+          "locale": "pt-BR"
+        },
+        {
+          "description": "Gummimetalllager hinten | Hinterachse | aus- und einbauen",
+          "locale": "de-DE"
+        },
+        {
+          "description": "Gummimetalllager hinten | Bakaksel | ut- og innmontere",
+          "locale": "nb-NO"
+        },
+        {
+          "description": "Zadní pryžokovové uložení | zadní náprava | demontáž a montáž",
+          "locale": "cs-CZ"
+        },
+        {
+          "description": "Gummimetalleje bagest | Bagaksel | af- og påmontering",
+          "locale": "da-DK"
+        },
+        {
+          "description": "Gummimetalllager hinten | Hinterachse | ve takılması",
+          "locale": "tr-TR"
+        },
+        {
+          "description": "Tuleja metalowo-gumowa z tyłu | Oś tylna | Wymontowanie i zamontowanie",
+          "locale": "pl-PL"
+        },
+        {
+          "description": "kumm-metall-kinnitus taga | tagasild | eemaldamine ja paigaldamine",
+          "locale": "et-EE"
+        },
+        {
+          "description": "Gumovo-kovové ložisko vzadu | Zadná náprava | demontovať a zabudovať",
+          "locale": "sk-SK"
+        },
+        {
+          "description": "Gummimetalllager hinten | 239 | 19",
+          "locale": "lt-LT"
+        },
+        {
+          "description": "Cuscinetti di gomma-metallo posteriori | Retrotreno | Stacco e riattacco",
+          "locale": "it-IT"
+        },
+        {
+          "description": "Gummimetallager, bak | Bakaxel | Demontera och montera",
+          "locale": "sv-SE"
+        },
+        {
+          "description": "Silentbloc trasero | Eje trasero | Desmontar y montar",
+          "locale": "es-ES"
+        },
+        {
+          "description": "リヤ ボンデッド ラバー マウント | リヤ アクスル | 取外し/取付け",
+          "locale": "ja-JP"
+        },
+        {
+          "description": "Сайлънт блок, отзад | Заден мост | демонтиране и монтиране",
+          "locale": "bg-BG"
+        },
+        {
+          "description": "Gummimetalllager hinten | 239 | 19",
+          "locale": "ar-SA"
+        },
+        {
+          "description": "Ελαστομεταλλική βάση πίσω | Πίσω άξονας | εξαγωγή και τοποθέτηση",
+          "locale": "el-GR"
+        },
+        {
+          "description": "Kumimetallilaakeri takana | Taka-akseli | irrotus ja kiinnitys",
+          "locale": "fi-FI"
+        },
+        {
+          "description": "Gummimetalllager hinten | 239 | 19",
+          "locale": "mk-MK"
+        },
+        {
+          "description": "Patin métal-caoutchouc arrière | Essieu arrière | Déposer et reposer",
+          "locale": "fr-FR"
+        },
+        {
+          "description": "Gummimetalllager hinten | 239 | 19",
+          "locale": "uk-UA"
+        },
+        {
+          "description": "Gummimetalllager hinten | 239 | 19",
+          "locale": "ro-RO"
+        },
+        {
+          "description": "Rear bonded rubber bush | Rear axle | Removing and installing",
+          "locale": "en-GB"
+        }
+      ]
+    }
+  ]
+}

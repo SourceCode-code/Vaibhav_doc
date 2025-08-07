@@ -1,0 +1,165 @@
+{
+  "tests": [
+    {
+      "Id": 0,
+      "labourOperationNumbers": [
+        "001010A7",
+        "20034055",
+        "90464015"
+      ],
+      "LoArray": [
+        {
+          "id": "8769a36d-bdff-4275-b99d-6663cc947390",
+          "version": 1,
+          "basenumberIdentifier": "200340",
+          "activityIdentifier": "55",
+          "description": "Diesel fuel filter | Application | Renewing",
+          "deviations": {
+            "SIDE": "-",
+            "INFO": "Maintenance",
+            "EIBO1": "Application",
+            "ML": "-",
+            "EIBO2": "-"
+          },
+          "afterSalesNumber": "2034"
+        },
+        {
+          "id": "782dcc35-99a6-4205-aa61-781f75103171",
+          "version": 1,
+          "basenumberIdentifier": "001010",
+          "activityIdentifier": "A7",
+          "description": "Delivery inspection | Execution",
+          "deviations": {
+            "SIDE": "-",
+            "INFO": "Maintenance",
+            "EIBO1": "-",
+            "ML": "-",
+            "EIBO2": "-"
+          },
+          "afterSalesNumber": "0101"
+        },
+        {
+          "id": "35fe5e75-72cc-4fd5-8857-760538f79de9",
+          "version": 1,
+          "basenumberIdentifier": "904640",
+          "activityIdentifier": "15",
+          "description": "Fog lights | Adjusting",
+          "deviations": {
+            "SIDE": "-",
+            "INFO": "Maintenance",
+            "EIBO1": "-",
+            "ML": "-",
+            "EIBO2": "-"
+          },
+          "afterSalesNumber": "9464"
+        }
+      ]
+    },
+    {
+      "Id":1,
+      "workTime": 169,
+      "effectiveWorkTime": 135,
+      "labourOperations": [
+        {
+          "id": "8769a36d-bdff-4275-b99d-6663cc947390",
+          "version": 1,
+          "workTime": 40,
+          "effectiveWorkTime": 40
+        },
+        {
+          "id": "35fe5e75-72cc-4fd5-8857-760538f79de9",
+          "version": 1,
+          "workTime": 21,
+          "effectiveWorkTime": 7
+        },
+        {
+          "id": "782dcc35-99a6-4205-aa61-781f75103171",
+          "version": 1,
+          "workTime": 108,
+          "effectiveWorkTime": 88
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "labourOperationNumbers": [
+        "40708055",
+        "60604019",
+        "80703017"
+      ],
+      "LoArray": [
+        {
+          "id": "46bb4e60-1cd4-4a7f-9441-776de2e6d4f4",
+          "version": 1,
+          "basenumberIdentifier": "407080",
+          "activityIdentifier": "55",
+          "description": "Brake fluid | Renewing",
+          "deviations": {
+            "SIDE": "-",
+            "INFO": "Maintenance",
+            "EIBO1": "-",
+            "ML": "-",
+            "EIBO2": "-"
+          },
+          "afterSalesNumber": "4708"
+        },
+        {
+          "id": "86480a20-3be7-4386-97fa-dfbc7496c809",
+          "version": 1,
+          "basenumberIdentifier": "807030",
+          "activityIdentifier": "17",
+          "description": "Refrigerant | Draining and filling",
+          "deviations": {
+            "SIDE": "-",
+            "INFO": "Maintenance",
+            "EIBO1": "-",
+            "ML": "-",
+            "EIBO2": "-"
+          },
+          "afterSalesNumber": "8703"
+        },
+        {
+          "id": "755b7072-60b1-4503-b864-5ecf2f801cc1",
+          "version": 1,
+          "basenumberIdentifier": "606040",
+          "activityIdentifier": "19",
+          "description": "Front air grille | Centre | Removing and installing",
+          "deviations": {
+            "SIDE": "Centre",
+            "INFO": "-",
+            "EIBO1": "-",
+            "ML": "-",
+            "EIBO2": "-"
+          },
+          "afterSalesNumber": "6604"
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Type": "CalculateWorkTimeForThreeLO",
+      "workTime": 136,
+      "effectiveWorkTime": 117,
+      "labourOperations": [
+        {
+          "id": "86480a20-3be7-4386-97fa-dfbc7496c809",
+          "version": 1,
+          "workTime": 70,
+          "effectiveWorkTime": 70
+        },
+        {
+          "id": "1af77c3a-58c3-4066-b59c-1c1ef7ba7ef2",
+          "version": 1,
+          "workTime": 0,
+          "effectiveWorkTime": 0
+        },
+        {
+          "id": "46bb4e60-1cd4-4a7f-9441-776de2e6d4f4",
+          "version": 1,
+          "workTime": 66,
+          "effectiveWorkTime": 47
+        }
+      ]
+    }
+  ]
+}

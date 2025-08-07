@@ -1,0 +1,43 @@
+{
+  "name": "vanguard",
+  "version": "1.0.0",
+  "description": "TestEnv",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "ui-smoke-QS": "cypress run --browser edge --spec cypress/e2e/SmokeTest_QS/**.js --headed --env allure=true",
+    "ui-smoke-Test": "cypress run --browser edge --spec cypress/e2e/SmokeTest_Vangaurd/**.js --headed --env allure=true",
+    "LOIS_smoke-Test": "cypress run --browser edge --spec cypress/e2e/LOIS-QS-Audi_Q4_e_tron/**.js --headed --env allure=true",
+    "LOIS_smoke-Arteon": "cypress run --browser edge --spec cypress/e2e/LOIS-QS-Arteon/13_V3_Endpoints/**.js --headed --env allure=true",
+    "ui-regression-allure": "cypress run --browser edge --spec cypress/e2e/Golf/**.js --headed --env allure=true",
+    "githubtest": "cypress run --spec cypress/e2e/LOIS-Test-Arteon/01_SmokeTest/ --env allure=true --reporter mocha-allure-reporter",
+    "ui-regression-allure_ID3": "cypress run --browser edge --spec cypress/e2e/ID3/**.js --headed",
+    "ui-regression-allure-QS": "cypress run --browser edge --spec cypress/e2e/QS2-Environment/**.js --headed --env allure=true",
+    "allure:clear": "rm -r allure-results/ allure-report cypress/screenshots || true",
+    "allure:report": "allure generate allure-results --clean -o allure-report",
+    "allure:history": "mv -f allure-report/history allure-results/history && rm -r allure-report || true",
+    "allure:report-test": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "clean:folders": "npm run clean:folders"
+  },
+  "author": "Anil",
+  "license": "ISC",
+  "devDependencies": {
+    "@shelex/cypress-allure-plugin": "^2.35.2",
+    "allure-commandline": "^2.24.1",
+    "cypress": "^12.0.0",
+    "cypress-iframe": "^1.0.1",
+    "cypress-map": "^1.14.0",
+    "mocha-allure-reporter": "^1.4.0",
+    "otplib": "^12.0.1"
+  },
+  "dependencies": {
+    "crypto-js": "^4.1.1",
+    "cypress-mochawesome-reporter": "^3.8.2",
+    "cypress-plugin-api": "^2.11.1",
+    "cypress-real-events": "^1.7.6",
+    "dotenv": "^16.3.1",
+    "node-xlsx": "^0.23.0",
+    "pdf-parse": "^1.1.1"
+  }
+}

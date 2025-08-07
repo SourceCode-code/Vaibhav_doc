@@ -1,0 +1,233 @@
+{
+  "tests": [
+    {
+      "Id": 0,
+      "basenumbers": "105700",
+      "labourOperationNumbers": "10570013",
+      "id": "36bb2e4c-a142-463f-a926-5a3236f50d55",
+      "version": 1,
+      "basenumberIdentifier": "105700",
+      "activityIdentifier": "13",
+      "description": "Cylinder head | Assembly tool | Securing",
+      "deviations": {
+        "SIDE": "-",
+        "INFO": "-",
+        "EIBO1": "Assembly tool",
+        "ML": "-",
+        "EIBO2": "-"
+      },
+      "afterSalesNumber": "1570"
+    },
+    {
+      "Id": 1,
+      "Type": "SubLO",
+      "basenumbers": "105700",
+      "labourOperationNumbers": "10570013",
+      "SubLOLength": 386,
+      "subLopId": "64916a59caebb6664e40cede",
+      "quantity": 0,
+      "basenumberIdentifier": "7000",
+      "activityIdentifier": "99",
+      "connectionCode": "-",
+      "equipment": "-",
+      "deviation": {
+        "INFORMATION": "-",
+        "SIDE": "-",
+        "ML": "-",
+        "EIBO1": "-",
+        "EIBO2": "-"
+      },
+      "description": "Set-up and prep., general | ."
+    },
+    {
+      "Id": 2,
+      "Type": "CalculateWorkTimeForOneLO",
+      "basenumbers": "105700",
+      "labourOperationNumbers": "10570013",
+      "workTime": 1129,
+      "effectiveWorkTime": 1129,
+      "labourOperations": [
+        {
+          "id": "36bb2e4c-a142-463f-a926-5a3236f50d55",
+          "version": 1,
+          "workTime": 1129,
+          "effectiveWorkTime": 1129
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Type": "searchLabourOperations",
+      "labourOperationNumbers": "10570013",
+      "afterSalesNumberinput": "1570",
+      "description": "Cylinder",
+      "id": "36bb2e4c-a142-463f-a926-5a3236f50d55",
+      "version": 1,
+      "number": "10570013",
+      "afterSalesNumber": "1570",
+      "plainDescription": "Cylinder head Securing"
+    },
+    {
+      "Id": 4,
+      "Type": "FindMatches",
+      "labourOperationNumbers": "10570013",
+      "id": "36bb2e4c-a142-463f-a926-5a3236f50d55",
+      "version": 1,
+      "description": "Cylinder head | Assembly tool | Securing",
+      "deviation": {
+        "SIDE": "-",
+        "INFO": "-",
+        "EIBO1": "Assembly tool",
+        "ML": "-",
+        "EIBO2": "-"
+      },
+      "engines": [
+        "DFGA",
+        "DBGC",
+        "DBGA"
+      ],
+      "transmissions": [
+        "SWV",
+        "SWU",
+        "SWW"
+      ],
+      "features": [
+        "1X0"
+      ],
+      "rearaxles": []
+    },
+    {
+      "Id": 5,
+      "Type": "LODescription",
+      "labourOperationNumbers": "10570013",
+      "id": "36bb2e4c-a142-463f-a926-5a3236f50d55",
+      "version": 1,
+      "descriptions": [
+        {
+          "description": "실린더 헤드 | 조립장비 | 고정",
+          "locale": "ko-KR"
+        },
+        {
+          "description": "Glava cilindara | Montažna naprava | pričvrstiti",
+          "locale": "hr-HR"
+        },
+        {
+          "description": "Zylinderkopf | 1010 | 13",
+          "locale": "bt-BR"
+        },
+        {
+          "description": "Cilinderkop | Montagegereedschap | bevestigen",
+          "locale": "nl-NL"
+        },
+        {
+          "description": "Zylinderkopf | 1010 | 13",
+          "locale": "lv-LV"
+        },
+        {
+          "description": "Zylinderkopf | 1010 | 13",
+          "locale": "ru-RU"
+        },
+        {
+          "description": "Zylinderkopf | 1010 | 13",
+          "locale": "sl-SL"
+        },
+        {
+          "description": "Hengerfej | Célszerszám | rögzítés",
+          "locale": "hu-HU"
+        },
+        {
+          "description": "Cabeçote | Dispositivo de montagem | fixar",
+          "locale": "pt-BR"
+        },
+        {
+          "description": "Zylinderkopf | Montagevorrichtung | befestigen",
+          "locale": "de-DE"
+        },
+        {
+          "description": "Zylinderkopf | Monteringsverktøy | feste",
+          "locale": "nb-NO"
+        },
+        {
+          "description": "Hlava válců | montážní přípravek | připevnit",
+          "locale": "cs-CZ"
+        },
+        {
+          "description": "Topstykke | Monteringsværktøj | fastgøres",
+          "locale": "da-DK"
+        },
+        {
+          "description": "Zylinderkopf | Montagevorrichtung | Sabitlenmesi",
+          "locale": "tr-TR"
+        },
+        {
+          "description": "Głowica silnika | Przyrząd montażowy | mocowanie",
+          "locale": "pl-PL"
+        },
+        {
+          "description": "plokikaas | montaažiseadis | kinnitamine",
+          "locale": "et-EE"
+        },
+        {
+          "description": "Hlava valca | Montážny prípravok | upevniť",
+          "locale": "sk-SK"
+        },
+        {
+          "description": "Zylinderkopf | 1010 | 13",
+          "locale": "lt-LT"
+        },
+        {
+          "description": "Testata | Dispositivo di montaggio | Fissaggio",
+          "locale": "it-IT"
+        },
+        {
+          "description": "Topplock | Monteringsverktyg | Fästa",
+          "locale": "sv-SE"
+        },
+        {
+          "description": "Culata | Dispositivo de montaje | fijar",
+          "locale": "es-ES"
+        },
+        {
+          "description": "シリンダー ヘッド | アッセンブリー ツール | 固定",
+          "locale": "ja-JP"
+        },
+        {
+          "description": "Цилиндрова глава | Монтажно приспособление | закрепване",
+          "locale": "bg-BG"
+        },
+        {
+          "description": "Zylinderkopf | 1010 | 13",
+          "locale": "ar-SA"
+        },
+        {
+          "description": "Κυλινδροκεφαλή | Σετ συναρμολόγησης | στερέωση",
+          "locale": "el-GR"
+        },
+        {
+          "description": "Sylinterikansi | Asennuslaite | kiinnitys",
+          "locale": "fi-FI"
+        },
+        {
+          "description": "Zylinderkopf | 1010 | 13",
+          "locale": "mk-MK"
+        },
+        {
+          "description": "Culasse | Dispositif de montage | fixer",
+          "locale": "fr-FR"
+        },
+        {
+          "description": "Zylinderkopf | 1010 | 13",
+          "locale": "uk-UA"
+        },
+        {
+          "description": "Zylinderkopf | 1010 | 13",
+          "locale": "ro-RO"
+        },
+        {
+          "description": "Cylinder head | Assembly tool | Securing",
+          "locale": "en-GB"
+        }
+      ]
+    }
+  ]
+}

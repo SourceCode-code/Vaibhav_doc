@@ -1,0 +1,257 @@
+{
+    "tests": [
+        {
+            "Id": 0,
+            "basenumbers": "001340",
+            "labourOperationNumbers": "001340A7",
+            "id": "d626eea5-0d03-480b-9ab8-391b5e376edd",
+            "version": 1,
+            "basenumberIdentifier": "001340",
+            "activityIdentifier": "A7",
+            "description": "Inspection | Execution",
+            "deviations": {
+                "SIDE": "-",
+                "INFO": "Maintenance",
+                "EIBO1": "-",
+                "ML": "-",
+                "EIBO2": "-"
+            },
+            "afterSalesNumber": "0134"
+        },
+        {
+            "Id": 1,
+            "basenumbers": "001340",
+            "labourOperationNumbers": "001340A7",
+            "id": "d626eea5-0d03-480b-9ab8-391b5e376edd",
+            "version": 1,
+            "basenumberIdentifier": "001340",
+            "activityIdentifier": "A7",
+            "description": "Inspection | Execution",
+            "deviations": {
+                "SIDE": "-",
+                "INFO": "Maintenance",
+                "EIBO1": "-",
+                "ML": "-",
+                "EIBO2": "-"
+            },
+            "afterSalesNumber": "0134"
+        },
+        {
+            "Id": 2,
+            "Type": "SubLO",
+            "basenumbers": "001340",
+            "labourOperationNumbers": "001340A7",
+            "SubLOLength": 18,
+            "subLopId": "649a2769471ea105f9daf23e",
+            "quantity": 0,
+            "basenumberIdentifier": "7000",
+            "activityIdentifier": "99",
+            "connectionCode": "-",
+            "equipment": "-",
+            "deviation": {
+                "INFORMATION": "-",
+                "SIDE": "-",
+                "ML": "-",
+                "EIBO1": "-",
+                "EIBO2": "-"
+            },
+            "description": "Set-up and prep., general | ."
+        },
+        {
+            "Id": 3,
+            "Type": "CalculateWorkTimeForOneLO",
+            "basenumbers": "001340",
+            "labourOperationNumbers": "001340A7",
+            "workTime": 137,
+            "effectiveWorkTime": 137,
+            "labourOperations": [
+                {
+                    "id": "d626eea5-0d03-480b-9ab8-391b5e376edd",
+                    "version": 1,
+                    "workTime": 137,
+                    "effectiveWorkTime": 137
+                }
+            ]
+        },
+        {
+            "Id": 4,
+            "Type": "searchLabourOperations",
+            "labourOperationNumbers": "001340A7",
+            "afterSalesNumberinput": "0134",
+            "description": "Inspection",
+            "id": "d626eea5-0d03-480b-9ab8-391b5e376edd",
+            "version": 1,
+            "number": "001340A7",
+            "afterSalesNumber": "0134",
+            "plainDescription": "Inspection Execution"
+        },
+        {
+            "Id": 5,
+            "Type": "FindMatches",
+            "labourOperationNumbers": "001340A7",
+            "id": "d626eea5-0d03-480b-9ab8-391b5e376edd",
+            "version": 1,
+            "description": "Inspection | Execution",
+            "deviation": {
+                "SIDE": "-",
+                "INFO": "Maintenance",
+                "EIBO1": "-",
+                "ML": "-",
+                "EIBO2": "-"
+            },
+            "engines": [
+                "EBJC",
+                "EBJD",
+                "EDCA",
+                "EBPA",
+                "EDCC",
+                "EBNA",
+                "EBJA"
+            ],
+            "transmissions": [
+                "UYY",
+                "UNP",
+                "TPG",
+                "UMF",
+                "UMG",
+                "THX",
+                "UYX"
+            ],
+            "features": [],
+            "rearaxles": []
+        },
+        {
+            "Id": 6,
+            "Type": "LODescription",
+            "labourOperationNumbers": "001340A7",
+            "id": "d626eea5-0d03-480b-9ab8-391b5e376edd",
+            "version": 1,
+            "descriptions": [
+                {
+                    "description": "인스팩션 | 실시",
+                    "locale": "ko-KR"
+                },
+                {
+                    "description": "Inspekcijski servis | provesti",
+                    "locale": "hr-HR"
+                },
+                {
+                    "description": "Inspektion | A7",
+                    "locale": "bt-BR"
+                },
+                {
+                    "description": "Inspectie | uitvoeren",
+                    "locale": "nl-NL"
+                },
+                {
+                    "description": "Inspektion | A7",
+                    "locale": "lv-LV"
+                },
+                {
+                    "description": "Inspektion | A7",
+                    "locale": "ru-RU"
+                },
+                {
+                    "description": "Inspektion | A7",
+                    "locale": "sl-SL"
+                },
+                {
+                    "description": "Ellenőrző szerviz | végrehajtás",
+                    "locale": "hu-HU"
+                },
+                {
+                    "description": "Inspeção | executar",
+                    "locale": "pt-BR"
+                },
+                {
+                    "description": "Inspektion | durchführen",
+                    "locale": "de-DE"
+                },
+                {
+                    "description": "Inspektion | gjennomføre",
+                    "locale": "nb-NO"
+                },
+                {
+                    "description": "Prohlídka | provést",
+                    "locale": "cs-CZ"
+                },
+                {
+                    "description": "Serviceeftersyn | gennemføres",
+                    "locale": "da-DK"
+                },
+                {
+                    "description": "Inspektion | uygulanması",
+                    "locale": "tr-TR"
+                },
+                {
+                    "description": "Przegląd | Wykonanie",
+                    "locale": "pl-PL"
+                },
+                {
+                    "description": "ülevaatus | teostamine",
+                    "locale": "et-EE"
+                },
+                {
+                    "description": "Prehliadka | zrealizovať",
+                    "locale": "sk-SK"
+                },
+                {
+                    "description": "Inspektion | A7",
+                    "locale": "lt-LT"
+                },
+                {
+                    "description": "Ispezione | esecuzione",
+                    "locale": "it-IT"
+                },
+                {
+                    "description": "Inspektion | Genomföra",
+                    "locale": "sv-SE"
+                },
+                {
+                    "description": "Inspección | Realizar",
+                    "locale": "es-ES"
+                },
+                {
+                    "description": "インスペクション | 実行",
+                    "locale": "ja-JP"
+                },
+                {
+                    "description": "Инспекция | извършване",
+                    "locale": "bg-BG"
+                },
+                {
+                    "description": "Inspektion | A7",
+                    "locale": "ar-SA"
+                },
+                {
+                    "description": "Επιθεώρηση | εκτέλεση",
+                    "locale": "el-GR"
+                },
+                {
+                    "description": "Tarkastushuolto | suorittaminen",
+                    "locale": "fi-FI"
+                },
+                {
+                    "description": "Inspektion | A7",
+                    "locale": "mk-MK"
+                },
+                {
+                    "description": "Service Entretien | exécution",
+                    "locale": "fr-FR"
+                },
+                {
+                    "description": "Inspektion | A7",
+                    "locale": "uk-UA"
+                },
+                {
+                    "description": "Inspektion | A7",
+                    "locale": "ro-RO"
+                },
+                {
+                    "description": "Inspection | Execution",
+                    "locale": "en-GB"
+                }
+            ]
+        }
+    ]
+}

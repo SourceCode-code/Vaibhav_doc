@@ -1,0 +1,66 @@
+import { subLO } from '../../Pageobjects/subLabourOperation';
+import { IdentityKitQSenv } from '../../Pageobjects/IdentityKitQS';
+
+let accesstoken = '';
+let filePath, sheetName;
+
+beforeEach(() => {
+  // Call create Access token
+  const Token = IdentityKitQSenv.createBaererAccessToken().access_token;
+  cy.task('getAccesstoken').then((token) => {
+    accesstoken = token;
+  })
+})
+
+describe('TestSuite Name: call LOIS', () => {
+
+  it('SubLO_Features-50559065-KA2', () => {
+
+    //Reading Data from Excel sheet
+    filePath = 'cypress//e2e//Testdata//AposnfApiData.xlsx';
+    sheetName = 'ID3-Features-KA2';
+    cy.task('readDataFromExcel', {
+      filePath, sheetName
+    }).then((rows) => {
+      subLO.getSubLabourOperationsWithFeatures(
+        Cypress.env("LOISQSEnv"),
+        accesstoken,
+        rows[0].language,
+        rows[0].Brand,
+        rows[0].ModelCode,
+        rows[0].MKBGroup,
+        rows[0].GKBGroup,
+        rows[0].BaseNo,
+        rows[0].LONo,
+        rows[0].PRNumber,
+        0)
+
+      cy.get('@GetSubLOWithfeatures').then((response) => {
+
+        //verify response status code
+        expect(response.status, 'Verify Status Code of response').to.be.equal(200)
+        //Print Response duration
+        cy.log('Response.duration = ' + JSON.stringify(response.duration));
+        //verify the Length of Sub-LO
+        expect(response.body.length.toString(), 'Total quantity of SubLO').length.equal(rows[0].SubLOLength);
+
+        //verify response body all array  key properties 
+        //Verify response body values should not empty
+        response.body.map((SublLOlist, index) => {
+          if (index <= 2) {
+            expect(SublLOlist.subLopId, 'SubLopId').not.to.be.empty;
+            expect(SublLOlist.quantity, 'Quantity').to.be.a("number");
+            expect(SublLOlist.basenumberIdentifier, 'BasenumberIdentifier').not.to.be.empty;
+            expect(SublLOlist.activityIdentifier, 'ActivityIdentifier').not.to.be.empty;
+            expect(SublLOlist.deviation, 'Deviation').not.to.be.empty;
+            expect(SublLOlist.description, 'Description').not.to.be.empty;
+          }
+        })
+
+
+      })
+    })
+
+  });
+})
+

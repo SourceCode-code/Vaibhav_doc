@@ -1,0 +1,231 @@
+{
+    "tests": [
+        {
+            "Id": 0,
+            "basenumbers": 501450,
+            "labourOperationNumbers": "501450P1",
+            "id": "7eb99189-aab4-445a-86a1-892178269bec",
+            "version": 2,
+            "basenumberIdentifier": "501450",
+            "activityIdentifier": "P1",
+            "description": "Outer side member | Left | Painting, S2",
+            "deviations": {
+                "SIDE": "Left",
+                "INFO": "Installed",
+                "EIBO1": "-",
+                "ML": "-",
+                "EIBO2": "-"
+            },
+            "afterSalesNumber": "5145/5356"
+        },
+        {
+            "Id": 1,
+            "Type": "SubLO",
+            "basenumbers": 501450,
+            "labourOperationNumbers": "501450P1",
+            "SubLOLength": 18,
+            "subLopId": "651d5b285f031874fea4766d",
+            "quantity": 0,
+            "basenumberIdentifier": "LLS001",
+            "activityIdentifier": "P0",
+            "connectionCode": "-",
+            "equipment": "-",
+            "deviation": {
+                "SIDE": "-",
+                "ML": "-",
+                "INFORMATION": "-",
+                "EIBO1": "-",
+                "EIBO2": "-"
+            },
+            "description": "Job administration | *"
+        },
+        {
+            "Id": 2,
+            "Type": "CalculateWorkTimeOfOneLO",
+            "basenumbers": "501450",
+            "labourOperationNumbers": "501450P1",
+            "workTime": 205,
+            "effectiveWorkTime": 205,
+            "labourOperations": [
+                {
+                    "id": "7eb99189-aab4-445a-86a1-892178269bec",
+                    "version": 1,
+                    "workTime": 205,
+                    "effectiveWorkTime": 205
+                }
+            ]
+        },
+        {
+            "Id": 3,
+            "Type": "searchLabourOperations",
+            "labourOperationNumbers": "501450P1",
+            "afterSalesNumberinput": "5145/5356",
+            "description": "Outer",
+            "id": "7eb99189-aab4-445a-86a1-892178269bec",
+            "version": 2,
+            "number": "501450P1",
+            "afterSalesNumber": "5145/5356",
+            "plainDescription": "Outer side member Painting, S2"
+        },
+        {
+            "Id": 4,
+            "Type": "FindMatches",
+            "labourOperationNumbers": "501450P1",
+            "id": "7eb99189-aab4-445a-86a1-892178269bec",
+            "version": 2,
+            "description": "Outer side member | Left | Painting, S2",
+            "deviation": {
+                "SIDE": "Left",
+                "INFO": "Installed",
+                "EIBO1": "-",
+                "ML": "-",
+                "EIBO2": "-"
+            },
+            "engines": [
+                "DFGA",
+                "DBGA",
+                "DBKA"
+            ],
+            "transmissions": [
+                "SWV",
+                "SWU",
+                "SWW"
+            ],
+            "features": [],
+            "rearaxles": []
+        },
+        {
+            "Id": 5,
+            "Type": "LODescription",
+            "labourOperation": "501450P1",
+            "id": "7eb99189-aab4-445a-86a1-892178269bec",
+            "version": 2,
+            "descriptions": [
+              {
+                "description": "외부 실 패널 | 좌측 | 도장 S2",
+                "locale": "ko-KR"
+              },
+              {
+                "description": "Nosač praga izvana | lijevo | lakiranje S2",
+                "locale": "hr-HR"
+              },
+              {
+                "description": "Unterholm außen | 1 | P1",
+                "locale": "bt-BR"
+              },
+              {
+                "description": "Unterholm außen | 1 | P1",
+                "locale": "lv-LV"
+              },
+              {
+                "description": "Buitenzijde dorpel | Links | spuiten L2",
+                "locale": "nl-NL"
+              },
+              {
+                "description": "Unterholm außen | 1 | P1",
+                "locale": "ru-RU"
+              },
+              {
+                "description": "Unterholm außen | 1 | P1",
+                "locale": "sl-SL"
+              },
+              {
+                "description": "Küszöb külső rész | bal | S2 fényezés",
+                "locale": "hu-HU"
+              },
+              {
+                "description": "Longarina inferior externa | esquerdo | pintar S2",
+                "locale": "pt-BR"
+              },
+              {
+                "description": "Unterholm außen | links | lackieren S2",
+                "locale": "de-DE"
+              },
+              {
+                "description": "Unterholm außen | på venstre side | lakkere S2",
+                "locale": "nb-NO"
+              },
+              {
+                "description": "Vnější práh | vlevo | lakovat S2",
+                "locale": "cs-CZ"
+              },
+              {
+                "description": "Udvendigt dørpanel | I venstre side | lakeres S2",
+                "locale": "da-DK"
+              },
+              {
+                "description": "Unterholm außen | links | boyama S2",
+                "locale": "tr-TR"
+              },
+              {
+                "description": "Próg zewnętrzny | Z lewej strony | lakierowanie S2",
+                "locale": "pl-PL"
+              },
+              {
+                "description": "alustala, väljas | vasakul | värvimine S2",
+                "locale": "et-EE"
+              },
+              {
+                "description": "Podbeh kolesa zvonku | vľavo | lakovať S2",
+                "locale": "sk-SK"
+              },
+              {
+                "description": "Unterholm außen | 1 | P1",
+                "locale": "lt-LT"
+              },
+              {
+                "description": "Longherone sottoporta esterno | a sinistra | Verniciatura S2",
+                "locale": "it-IT"
+              },
+              {
+                "description": "Yttre tröskelbalk | Vänster | Lackera S2",
+                "locale": "sv-SE"
+              },
+              {
+                "description": "Larguero inferior exterior | Lado izquierdo | pintar S2",
+                "locale": "es-ES"
+              },
+              {
+                "description": "アウター サイド メンバー | 左 | 塗装 S2",
+                "locale": "ja-JP"
+              },
+              {
+                "description": "Подова греда, външна | вляво | боядисване S2",
+                "locale": "bg-BG"
+              },
+              {
+                "description": "Unterholm außen | 1 | P1",
+                "locale": "ar-SA"
+              },
+              {
+                "description": "Μαρσπιέ εξωτερικά | αριστερά | βαφή S2",
+                "locale": "el-GR"
+              },
+              {
+                "description": "Kynnyskotelon ulko-osa | vasemmalla | maalaus S2",
+                "locale": "fi-FI"
+              },
+              {
+                "description": "Unterholm außen | 1 | P1",
+                "locale": "mk-MK"
+              },
+              {
+                "description": "Bas de caisse extérieur | Côté gauche | peindre S2",
+                "locale": "fr-FR"
+              },
+              {
+                "description": "Unterholm außen | 1 | P1",
+                "locale": "uk-UA"
+              },
+              {
+                "description": "Unterholm außen | 1 | P1",
+                "locale": "ro-RO"
+              },
+              {
+                "description": "Outer side member | Left | Painting, S2",
+                "locale": "en-GB"
+              }
+            ]
+        }
+    ]
+}

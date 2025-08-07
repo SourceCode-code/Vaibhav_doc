@@ -1,0 +1,168 @@
+{
+    "tests": [
+        {
+            "Id": 0,
+            "Vichle": "Arteon",
+            "Type": "CalculateWorkTimeForOneLO",
+            "basenumbers": "105700",
+            "labourOperationNumbers": "10570013",
+            "workTime": 1213,
+            "effectiveWorkTime": 1213,
+            "labourOperations": [
+                {
+                    "id": "7a72b5e6-8398-4e71-bedc-50a2ccfc5a40",
+                    "version": 1,
+                    "workTime": 1213,
+                    "effectiveWorkTime": 1213
+                }
+            ]
+        },
+        {
+            "Id": 1,
+            "Vichle": "Arteon",
+            "Type": "GetLOWithBaseNO",
+            "basenumbers": "501090",
+            "labourOperationNumbers": "501090M5",
+            "workTime": 637,
+            "effectiveWorkTime": 637,
+            "labourOperations": [
+                {
+                    "id": "0749702b-83d2-4e33-ae11-ed1b0296e72e",
+                    "version": 1,
+                    "workTime": 637,
+                    "effectiveWorkTime": 637
+                }
+            ]
+        },
+        {
+            "Id": 2,
+            "Vichle": "Arteon",
+            "Type": "GetLOWithBaseNo",
+            "basenumbers": "105700",
+            "LOarray":[
+
+                {
+                    "id": "cb147b92-813d-4432-ab1e-3b270500e6d0",
+                    "version": 1,
+                    "basenumberIdentifier": "105700",
+                    "activityIdentifier": "19",
+                    "description": "Cylinder head | Removing and installing",
+                    "deviations": {
+                      "SIDE": "-",
+                      "INFO": "For internal use only",
+                      "EIBO1": "-",
+                      "ML": "-",
+                      "EIBO2": "-"
+                    },
+                    "afterSalesNumber": "1570"
+                  },
+                  {
+                    "id": "8ca264d8-93b7-4d0a-8679-9956f1841e21",
+                    "version": 1,
+                    "basenumberIdentifier": "105700",
+                    "activityIdentifier": "C1",
+                    "description": "Cylinder head | R&I complete",
+                    "deviations": {
+                      "SIDE": "-",
+                      "INFO": "-",
+                      "EIBO1": "-",
+                      "ML": "-",
+                      "EIBO2": "-"
+                    },
+                    "afterSalesNumber": "1570"
+                  },
+                  {
+                    "id": "b4af6bb6-23df-4720-b9f2-41afbf946296",
+                    "version": 1,
+                    "basenumberIdentifier": "105700",
+                    "activityIdentifier": "55",
+                    "description": "Cylinder head | Renewing",
+                    "deviations": {
+                      "SIDE": "-",
+                      "INFO": "For internal use only",
+                      "EIBO1": "-",
+                      "ML": "-",
+                      "EIBO2": "-"
+                    },
+                    "afterSalesNumber": "1570"
+                  },
+                  {
+                    "id": "ee1b260c-c6ab-4fd7-9f3b-276f09a451e5",
+                    "version": 1,
+                    "basenumberIdentifier": "105700",
+                    "activityIdentifier": "C1",
+                    "description": "Cylinder head | R&I complete",
+                    "deviations": {
+                      "SIDE": "-",
+                      "INFO": "-",
+                      "EIBO1": "-",
+                      "ML": "-",
+                      "EIBO2": "-"
+                    },
+                    "afterSalesNumber": "1570"
+                  },
+                  {
+                    "id": "7a72b5e6-8398-4e71-bedc-50a2ccfc5a40",
+                    "version": 1,
+                    "basenumberIdentifier": "105700",
+                    "activityIdentifier": "13",
+                    "description": "Cylinder head | Assembly tool | Securing",
+                    "deviations": {
+                      "SIDE": "-",
+                      "INFO": "-",
+                      "EIBO1": "Assembly tool",
+                      "ML": "-",
+                      "EIBO2": "-"
+                    },
+                    "afterSalesNumber": "1570"
+                  },
+                  {
+                    "id": "079af6ba-2e92-4068-a9b1-7a8657ed9e96",
+                    "version": 1,
+                    "basenumberIdentifier": "105700",
+                    "activityIdentifier": "55",
+                    "description": "Cylinder head | Renewing",
+                    "deviations": {
+                      "SIDE": "-",
+                      "INFO": "-",
+                      "EIBO1": "-",
+                      "ML": "-",
+                      "EIBO2": "-"
+                    },
+                    "afterSalesNumber": "1570"
+                  },
+                  {
+                    "id": "36bb2e4c-a142-463f-a926-5a3236f50d55",
+                    "version": 1,
+                    "basenumberIdentifier": "105700",
+                    "activityIdentifier": "13",
+                    "description": "Cylinder head | Assembly tool | Securing",
+                    "deviations": {
+                      "SIDE": "-",
+                      "INFO": "-",
+                      "EIBO1": "Assembly tool",
+                      "ML": "-",
+                      "EIBO2": "-"
+                    },
+                    "afterSalesNumber": "1570"
+                  },
+                  {
+                    "id": "9c304c1d-cde2-443f-8e38-e89dec710d16",
+                    "version": 1,
+                    "basenumberIdentifier": "105700",
+                    "activityIdentifier": "55",
+                    "description": "Cylinder head | Renewing",
+                    "deviations": {
+                      "SIDE": "-",
+                      "INFO": "-",
+                      "EIBO1": "-",
+                      "ML": "-",
+                      "EIBO2": "-"
+                    },
+                    "afterSalesNumber": "1570"
+                  }
+            ]
+        }
+
+    ]
+}

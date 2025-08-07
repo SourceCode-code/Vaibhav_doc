@@ -1,0 +1,319 @@
+{
+    "tests": [
+        {
+            "Id": 0,
+            "basenumbers": "001010",
+            "labourOperationNumbers": "001010A7",
+            "id": "8c23c8f5-d059-4ee2-a400-5d91b722e3df",
+            "version": 1,
+            "basenumberIdentifier": "001010",
+            "activityIdentifier": "A7",
+            "description": "Delivery inspection | Execution",
+            "deviations": {
+              "SIDE": "-",
+              "INFO": "Maintenance",
+              "EIBO1": "-",
+              "ML": "-",
+              "EIBO2": "-"
+            },
+            "afterSalesNumber": "0101"
+        },
+        {
+            "Id": 1,
+            "basenumbers": "001010",
+            "labourOperationNumbers": "001010A7",
+            "id": "8c23c8f5-d059-4ee2-a400-5d91b722e3df",
+            "version": 1,
+            "basenumberIdentifier": "001010",
+            "activityIdentifier": "A7",
+            "description": "Delivery inspection | Execution",
+            "deviations": {
+              "SIDE": "-",
+              "INFO": "Maintenance",
+              "EIBO1": "-",
+              "ML": "-",
+              "EIBO2": "-"
+            },
+            "afterSalesNumber": "0101"
+        },
+        {
+            "Id": 2,
+            "Type": "SubLO",
+            "basenumbers": "001340",
+            "labourOperationNumbers": "001340A7",
+            "SubLOLength": 5,
+            "subLoArray":
+            [
+                {
+                  "subLopId": "649a26b8471ea105f9da9a3a",
+                  "quantity": 0,
+                  "basenumberIdentifier": "7000",
+                  "activityIdentifier": "99",
+                  "connectionCode": "-",
+                  "equipment": "-",
+                  "deviation": {
+                    "SIDE": "-",
+                    "ML": "-",
+                    "INFORMATION": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                  },
+                  "description": "Set-up and prep., general | ."
+                },
+                {
+                  "subLopId": "649a26b8471ea105f9da9a3b",
+                  "quantity": 0,
+                  "basenumberIdentifier": "8200",
+                  "activityIdentifier": "99",
+                  "connectionCode": "-",
+                  "equipment": "-",
+                  "deviation": {
+                    "SIDE": "-",
+                    "ML": "-",
+                    "INFORMATION": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                  },
+                  "description": "Protective pad | ."
+                },
+                {
+                  "subLopId": "649a26b8471ea105f9da9a3c",
+                  "quantity": 0,
+                  "basenumberIdentifier": "8300",
+                  "activityIdentifier": "99",
+                  "connectionCode": "-",
+                  "equipment": "-",
+                  "deviation": {
+                    "SIDE": "-",
+                    "ML": "-",
+                    "INFORMATION": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                  },
+                  "description": "Lifting platform | ."
+                },
+                {
+                  "subLopId": "649a26b8471ea105f9da9a3d",
+                  "quantity": 0,
+                  "basenumberIdentifier": "001010",
+                  "activityIdentifier": "A7",
+                  "connectionCode": "-",
+                  "equipment": "-",
+                  "deviation": {
+                    "SIDE": "-",
+                    "ML": "-",
+                    "INFORMATION": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                  },
+                  "description": "Delivery inspection | Execution"
+                },
+                {
+                  "subLopId": "649a26b8471ea105f9da9a3f",
+                  "quantity": 0,
+                  "basenumberIdentifier": "0150B",
+                  "activityIdentifier": "99",
+                  "connectionCode": "-",
+                  "equipment": "-",
+                  "deviation": {
+                    "SIDE": "-",
+                    "ML": "-",
+                    "INFORMATION": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                  },
+                  "description": "Including GFS/GFF | ."
+                }
+              ]
+        },
+        {
+            "Id": 3,
+            "Type": "CalculateWorkTimeForOneLO",
+            "basenumbers": "001340",
+            "labourOperationNumbers": "001340A7",
+            "workTime": 98,
+            "effectiveWorkTime": 98,
+            "labourOperations": [
+              {
+                "id": "8c23c8f5-d059-4ee2-a400-5d91b722e3df",
+                "version": 1,
+                "workTime": 98,
+                "effectiveWorkTime": 98
+                }
+            ]
+        },
+        {
+            "Id": 4,
+            "Type": "searchLabourOperations",
+            "labourOperationNumbers": "001010A7",
+            "afterSalesNumberinput": "0101",
+            "description": "Delivery",
+            "id": "8c23c8f5-d059-4ee2-a400-5d91b722e3df",
+            "version": 1,
+            "number": "001010A7",
+            "afterSalesNumber": "0101",
+            "plainDescription": "Delivery inspection Execution"
+        },
+        {
+            "Id": 5,
+            "Type": "FindMatches",
+            "labourOperationNumbers": "001010A7",
+            "id": "8c23c8f5-d059-4ee2-a400-5d91b722e3df",
+            "version": 1,
+            "description": "Delivery inspection | Execution",
+            "deviation": {
+              "SIDE": "-",
+              "INFO": "Maintenance",
+              "EIBO1": "-",
+              "ML": "-",
+              "EIBO2": "-"
+            },
+            "engines": [
+              "ECUA",
+              "EBRA",
+              "EDDA"
+            ],
+            "transmissions": [
+              "UXJ",
+              "UWN",
+              "TXF"
+            ],
+            "features": [],
+            "rearaxles": []
+          
+        },
+        {
+            "Id": 6,
+            "Type": "LODescription",
+            "labourOperationNumbers": "001010A7",
+            "id": "8c23c8f5-d059-4ee2-a400-5d91b722e3df",
+            "version": 1,
+            "descriptions": [
+              {
+                "description": "인도 전 점검 | 실시",
+                "locale": "ko-KR"
+              },
+              {
+                "description": "Primopredajni inspekcijski servis | provesti",
+                "locale": "hr-HR"
+              },
+              {
+                "description": "Übergabe-Inspektion | A7",
+                "locale": "bt-BR"
+              },
+              {
+                "description": "Aflevering Service | uitvoeren",
+                "locale": "nl-NL"
+              },
+              {
+                "description": "Übergabe-Inspektion | A7",
+                "locale": "lv-LV"
+              },
+              {
+                "description": "Übergabe-Inspektion | A7",
+                "locale": "ru-RU"
+              },
+              {
+                "description": "Übergabe-Inspektion | A7",
+                "locale": "sl-SL"
+              },
+              {
+                "description": "Átadás előtti ellenőrzés | végrehajtás",
+                "locale": "hu-HU"
+              },
+              {
+                "description": "Inspeção de entrega | executar",
+                "locale": "pt-BR"
+              },
+              {
+                "description": "Übergabe-Inspektion | durchführen",
+                "locale": "de-DE"
+              },
+              {
+                "description": "Übergabe-Inspektion | gjennomføre",
+                "locale": "nb-NO"
+              },
+              {
+                "description": "Předprodejní prohlídka | provést",
+                "locale": "cs-CZ"
+              },
+              {
+                "description": "Nyvognsinspektion | gennemføres",
+                "locale": "da-DK"
+              },
+              {
+                "description": "Übergabe-Inspektion | uygulanması",
+                "locale": "tr-TR"
+              },
+              {
+                "description": "Przegląd przedsprzedażny | Wykonanie",
+                "locale": "pl-PL"
+              },
+              {
+                "description": "kätteandmiseelne ülevaatus | teostamine",
+                "locale": "et-EE"
+              },
+              {
+                "description": "Predpredajný servis | zrealizovať",
+                "locale": "sk-SK"
+              },
+              {
+                "description": "Übergabe-Inspektion | A7",
+                "locale": "lt-LT"
+              },
+              {
+                "description": "Ispezione alla consegna | esecuzione",
+                "locale": "it-IT"
+              },
+              {
+                "description": "Leveransservice | Genomföra",
+                "locale": "sv-SE"
+              },
+              {
+                "description": "Inspección de entrega | Realizar",
+                "locale": "es-ES"
+              },
+              {
+                "description": "デリバリー インスペクション | 実行",
+                "locale": "ja-JP"
+              },
+              {
+                "description": "Предпродажбена инспекция | извършване",
+                "locale": "bg-BG"
+              },
+              {
+                "description": "Übergabe-Inspektion | A7",
+                "locale": "ar-SA"
+              },
+              {
+                "description": "Επιθεώρηση παράδοσης | εκτέλεση",
+                "locale": "el-GR"
+              },
+              {
+                "description": "Luovutushuolto | suorittaminen",
+                "locale": "fi-FI"
+              },
+              {
+                "description": "Übergabe-Inspektion | A7",
+                "locale": "mk-MK"
+              },
+              {
+                "description": "Service Mise à la Route | exécution",
+                "locale": "fr-FR"
+              },
+              {
+                "description": "Übergabe-Inspektion | A7",
+                "locale": "uk-UA"
+              },
+              {
+                "description": "Übergabe-Inspektion | A7",
+                "locale": "ro-RO"
+              },
+              {
+                "description": "Delivery inspection | Execution",
+                "locale": "en-GB"
+              }
+            ]
+        }
+    ]
+}

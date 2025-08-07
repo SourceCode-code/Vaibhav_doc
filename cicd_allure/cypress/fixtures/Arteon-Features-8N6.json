@@ -1,0 +1,233 @@
+{
+  "tests": [
+    {
+      "Id": 0,
+      "basenumbers": "604100",
+      "labourOperationNumbers": "60410019",
+      "id": "18807588-1567-4b4f-b92e-d550af9b1bfe",
+      "version": 1,
+      "basenumberIdentifier": "604100",
+      "activityIdentifier": "19",
+      "description": "Windscreen | Removing and installing",
+      "deviations": {
+        "SIDE": "-",
+        "INFO": "-",
+        "EIBO1": "-",
+        "ML": "-",
+        "EIBO2": "-"
+      },
+      "afterSalesNumber": "6410/6409"
+    },
+    {
+      "Id": 1,
+      "Type": "SubLO",
+      "basenumbers": "604100",
+      "labourOperationNumbers": "60410019",
+      "SubLOLength": 86,
+      "subLopId": "649166eccaebb6664e3bd86f",
+      "quantity": 0,
+      "basenumberIdentifier": "7000",
+      "activityIdentifier": "99",
+      "connectionCode": "-",
+      "equipment": "-",
+      "deviation": {
+        "INFORMATION": "-",
+        "SIDE": "-",
+        "ML": "-",
+        "EIBO1": "-",
+        "EIBO2": "-"
+      },
+      "description": "Set-up and prep., general | ."
+    },
+    {
+      "Id": 2,
+      "Type": "CalculateWorkTimeForOneLO",
+      "basenumbers": "604100",
+      "labourOperationNumbers": "60410019",
+      "workTime": 332,
+      "effectiveWorkTime": 332,
+      "labourOperations": [
+        {
+          "id": "18807588-1567-4b4f-b92e-d550af9b1bfe",
+          "version": 1,
+          "workTime": 332,
+          "effectiveWorkTime": 332
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Type": "searchLabourOperations",
+      "labourOperationNumbers": "60410019",
+      "afterSalesNumberinput": "6410/6409",
+      "description": "Windscreen",
+      "id": "18807588-1567-4b4f-b92e-d550af9b1bfe",
+      "version": 1,
+      "number": "60410019",
+      "afterSalesNumber": "6410/6409",
+      "plainDescription": "Windscreen Removing and installing"
+    },
+    {
+      "Id": 4,
+      "Type": "FindMatches",
+      "labourOperationNumbers": "60410019",
+      "id": "18807588-1567-4b4f-b92e-d550af9b1bfe",
+      "version": 1,
+      "description": "Windscreen | Removing and installing",
+      "deviation": {
+        "SIDE": "-",
+        "INFO": "-",
+        "EIBO1": "-",
+        "ML": "-",
+        "EIBO2": "-"
+      },
+      "engines": [
+        "DFGA",
+        "DBGA",
+        "DBKA"
+      ],
+      "transmissions": [
+        "SWV",
+        "SWU",
+        "SWW"
+      ],
+      "features": [
+        "8N6"
+      ],
+      "rearaxles": []
+    },
+    {
+      "Id": 5,
+      "Type": "LODescription",
+      "labourOperationNumbers": "60410019",
+      "id": "18807588-1567-4b4f-b92e-d550af9b1bfe",
+      "version": 1,
+      "descriptions": [
+        {
+          "description": "프론트 윈드쉴드 | 탈장착",
+          "locale": "ko-KR"
+        },
+        {
+          "description": "Vjetrobransko staklo | demontaža i montaža",
+          "locale": "hr-HR"
+        },
+        {
+          "description": "Frontscheibe | 19",
+          "locale": "bt-BR"
+        },
+        {
+          "description": "Frontscheibe | 19",
+          "locale": "lv-LV"
+        },
+        {
+          "description": "Voorruit | uit- en inbouwen",
+          "locale": "nl-NL"
+        },
+        {
+          "description": "Frontscheibe | 19",
+          "locale": "ru-RU"
+        },
+        {
+          "description": "Frontscheibe | 19",
+          "locale": "sl-SL"
+        },
+        {
+          "description": "Szélvédő | Ki- és beszerelés",
+          "locale": "hu-HU"
+        },
+        {
+          "description": "Para-brisa | remover e instalar",
+          "locale": "pt-BR"
+        },
+        {
+          "description": "Frontscheibe | aus- und einbauen",
+          "locale": "de-DE"
+        },
+        {
+          "description": "Frontscheibe | ut- og innmontere",
+          "locale": "nb-NO"
+        },
+        {
+          "description": "Čelní sklo | demontáž a montáž",
+          "locale": "cs-CZ"
+        },
+        {
+          "description": "Forrude | af- og påmontering",
+          "locale": "da-DK"
+        },
+        {
+          "description": "Frontscheibe | ve takılması",
+          "locale": "tr-TR"
+        },
+        {
+          "description": "Przednia szyba | Wymontowanie i zamontowanie",
+          "locale": "pl-PL"
+        },
+        {
+          "description": "esiklaas | eemaldamine ja paigaldamine",
+          "locale": "et-EE"
+        },
+        {
+          "description": "Čelné sklo | demontovať a zabudovať",
+          "locale": "sk-SK"
+        },
+        {
+          "description": "Frontscheibe | 19",
+          "locale": "lt-LT"
+        },
+        {
+          "description": "Parabrezza | Stacco e riattacco",
+          "locale": "it-IT"
+        },
+        {
+          "description": "Vindruta | Demontera och montera",
+          "locale": "sv-SE"
+        },
+        {
+          "description": "Parabrisas | Desmontar y montar",
+          "locale": "es-ES"
+        },
+        {
+          "description": "ウインドスクリーン | 取外し/取付け",
+          "locale": "ja-JP"
+        },
+        {
+          "description": "Предно стъкло | демонтиране и монтиране",
+          "locale": "bg-BG"
+        },
+        {
+          "description": "Frontscheibe | 19",
+          "locale": "ar-SA"
+        },
+        {
+          "description": "Μπροστινό παρμπρίζ | εξαγωγή και τοποθέτηση",
+          "locale": "el-GR"
+        },
+        {
+          "description": "Tuulilasi | irrotus ja kiinnitys",
+          "locale": "fi-FI"
+        },
+        {
+          "description": "Frontscheibe | 19",
+          "locale": "mk-MK"
+        },
+        {
+          "description": "Pare-brise | Déposer et reposer",
+          "locale": "fr-FR"
+        },
+        {
+          "description": "Frontscheibe | 19",
+          "locale": "uk-UA"
+        },
+        {
+          "description": "Frontscheibe | 19",
+          "locale": "ro-RO"
+        },
+        {
+          "description": "Windscreen | Removing and installing",
+          "locale": "en-GB"
+        }
+      ]
+    }
+  ]
+}

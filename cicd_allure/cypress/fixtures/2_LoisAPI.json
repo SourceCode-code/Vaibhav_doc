@@ -1,0 +1,2835 @@
+{
+    "tests": [
+
+      {
+        "FirstSubLO":[
+            {
+                "subLopId": "649165b6caebb6664e3a86db",
+                "quantity": 0,
+                "basenumberIdentifier": "7000",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Set-up and prep., general | ."
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86dc",
+                "quantity": 0,
+                "basenumberIdentifier": "8300",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Lifting platform | ."
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86dd",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "606160",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Left",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom <> Front wheel housing liner | Left | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86de",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "606160",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Right",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom <> Front wheel housing liner | Right | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86df",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Front",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Front | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86e0",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Rear",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Rear | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86e1",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Removing and installing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86e2",
+                "quantity": 0,
+                "basenumberIdentifier": "107110",
+                "activityIdentifier": "09",
+                "connectionCode": "907090",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "Oil level and oil temperature sender",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil level and oil temperature sender <> Wiring harness | G266 | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86e3",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Cover | Removing and installing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86e4",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Sump <> Sump | Cover | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86e5",
+                "quantity": 0,
+                "basenumberIdentifier": "8200",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Protective pad | ."
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86e6",
+                "quantity": 0,
+                "basenumberIdentifier": "107010",
+                "activityIdentifier": "35",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Engine oil | Checking and topping up"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86e7",
+                "quantity": 0,
+                "basenumberIdentifier": "107140",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Cap for oil filler | Removing and installing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86e8",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86e9",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Removing and installing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86ea",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Cleaning"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86eb",
+                "quantity": 0,
+                "basenumberIdentifier": "107010",
+                "activityIdentifier": "17",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Engine oil | Draining and filling"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86ec",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "304350",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump <> Gearbox | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86ed",
+                "quantity": 0,
+                "basenumberIdentifier": "T10058",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Socket XZN | ."
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86ee",
+                "quantity": 0,
+                "basenumberIdentifier": "3185",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "T-bar and socket, 10 mm | ."
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86ef",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "B7",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Positioning"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86f0",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Removing and installing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86f1",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "51",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Sealing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86f2",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Cleaning"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86f3",
+                "quantity": 0,
+                "basenumberIdentifier": "100610",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sealing flange for crankshaft <> Sump | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86f4",
+                "quantity": 0,
+                "basenumberIdentifier": "103590",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Crankshaft oil seal, on gearbox side <> Sump | Cover | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86f5",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86f6",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 3",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 3 | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86f7",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 3",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 3 | Removing and installing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86f8",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Partition",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Partition | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86f9",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Partition",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Partition | Removing and installing"
+            }
+        ],
+        "SecondSubLO":[
+            {
+                "subLopId": "649165b6caebb6664e3a86fa",
+                "quantity": 0,
+                "basenumberIdentifier": "7000",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Set-up and prep., general | ."
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86fb",
+                "quantity": 0,
+                "basenumberIdentifier": "8300",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Lifting platform | ."
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86fc",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "606160",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Left",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom <> Front wheel housing liner | Left | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86fd",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "606160",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Right",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom <> Front wheel housing liner | Right | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86fe",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Front",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Front | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a86ff",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Rear",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Rear | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8700",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Removing and installing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8701",
+                "quantity": 0,
+                "basenumberIdentifier": "107110",
+                "activityIdentifier": "09",
+                "connectionCode": "907090",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "Oil level and oil temperature sender",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil level and oil temperature sender <> Wiring harness | G266 | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8702",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Cover | Removing and installing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8703",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Sump <> Sump | Cover | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8704",
+                "quantity": 0,
+                "basenumberIdentifier": "8200",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Protective pad | ."
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8705",
+                "quantity": 0,
+                "basenumberIdentifier": "107010",
+                "activityIdentifier": "35",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Engine oil | Checking and topping up"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8706",
+                "quantity": 0,
+                "basenumberIdentifier": "107140",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Cap for oil filler | Removing and installing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8707",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8708",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Removing and installing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8709",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Cleaning"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a870a",
+                "quantity": 0,
+                "basenumberIdentifier": "107010",
+                "activityIdentifier": "17",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Engine oil | Draining and filling"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a870b",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "304350",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump <> Gearbox | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a870c",
+                "quantity": 0,
+                "basenumberIdentifier": "T10058",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Socket XZN | ."
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a870d",
+                "quantity": 0,
+                "basenumberIdentifier": "3185",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "T-bar and socket, 10 mm | ."
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a870e",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "B7",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Positioning"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a870f",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Removing and installing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8710",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "51",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Sealing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8711",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Cleaning"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8712",
+                "quantity": 0,
+                "basenumberIdentifier": "100610",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sealing flange for crankshaft <> Sump | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8713",
+                "quantity": 0,
+                "basenumberIdentifier": "103590",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Crankshaft oil seal, on gearbox side <> Sump | Cover | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8714",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8715",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 4",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 4 | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8716",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 4",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 4 | Removing and installing"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8717",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Partition",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Partition | Detaching and attaching"
+            },
+            {
+                "subLopId": "649165b6caebb6664e3a8718",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Partition",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Partition | Removing and installing"
+            }
+        ],
+        "ThirdSubLO":[
+            {
+                "subLopId": "64916669caebb6664e3b350c",
+                "quantity": 0,
+                "basenumberIdentifier": "7000",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Set-up and prep., general | ."
+            },
+            {
+                "subLopId": "64916669caebb6664e3b350d",
+                "quantity": 0,
+                "basenumberIdentifier": "8300",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Lifting platform | ."
+            },
+            {
+                "subLopId": "64916669caebb6664e3b350e",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "606160",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Left",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom <> Front wheel housing liner | Left | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b350f",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "606160",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Right",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom <> Front wheel housing liner | Right | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3510",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Front",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Front | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3511",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Rear",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Rear | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3512",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Removing and installing"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3513",
+                "quantity": 0,
+                "basenumberIdentifier": "107110",
+                "activityIdentifier": "09",
+                "connectionCode": "907090",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "Oil level and oil temperature sender",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil level and oil temperature sender <> Wiring harness | G266 | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3514",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Cover | Removing and installing"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3515",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Sump <> Sump | Cover | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3516",
+                "quantity": 0,
+                "basenumberIdentifier": "8200",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Protective pad | ."
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3517",
+                "quantity": 0,
+                "basenumberIdentifier": "107010",
+                "activityIdentifier": "35",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Engine oil | Checking and topping up"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3518",
+                "quantity": 0,
+                "basenumberIdentifier": "107140",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Cap for oil filler | Removing and installing"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3519",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b351a",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Removing and installing"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b351b",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Cleaning"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b351c",
+                "quantity": 0,
+                "basenumberIdentifier": "107010",
+                "activityIdentifier": "17",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Engine oil | Draining and filling"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b351d",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "304350",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump <> Gearbox | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b351e",
+                "quantity": 0,
+                "basenumberIdentifier": "T10058",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Socket XZN | ."
+            },
+            {
+                "subLopId": "64916669caebb6664e3b351f",
+                "quantity": 0,
+                "basenumberIdentifier": "3185",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "T-bar and socket, 10 mm | ."
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3520",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "B7",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Positioning"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3521",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Removing and installing"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3522",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "51",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Sealing"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3523",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Cleaning"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3524",
+                "quantity": 0,
+                "basenumberIdentifier": "100610",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sealing flange for crankshaft <> Sump | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3525",
+                "quantity": 0,
+                "basenumberIdentifier": "103590",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Crankshaft oil seal, on gearbox side <> Sump | Cover | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3526",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3527",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Cleaning"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3528",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "B7",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Positioning"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b3529",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Removing and installing"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b352a",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b352b",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "51",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Sealing"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b352c",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 2",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 2 | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b352d",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 2",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 2 | Removing and installing"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b352e",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Partition",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Partition | Detaching and attaching"
+            },
+            {
+                "subLopId": "64916669caebb6664e3b352f",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Partition",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Partition | Removing and installing"
+            }
+        ],
+        "FourSubLO":[
+            {
+                "subLopId": "6491666dcaebb6664e3b3635",
+                "quantity": 0,
+                "basenumberIdentifier": "7000",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Set-up and prep., general | ."
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3636",
+                "quantity": 0,
+                "basenumberIdentifier": "8300",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Lifting platform | ."
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3637",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "606160",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Left",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom <> Front wheel housing liner | Left | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3638",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "606160",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Right",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom <> Front wheel housing liner | Right | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3639",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Front",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Front | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b363a",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Rear",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Rear | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b363b",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Removing and installing"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b363c",
+                "quantity": 0,
+                "basenumberIdentifier": "107110",
+                "activityIdentifier": "09",
+                "connectionCode": "907090",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "Oil level and oil temperature sender",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil level and oil temperature sender <> Wiring harness | G266 | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b363d",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Cover | Removing and installing"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b363e",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Sump <> Sump | Cover | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b363f",
+                "quantity": 0,
+                "basenumberIdentifier": "8200",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Protective pad | ."
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3640",
+                "quantity": 0,
+                "basenumberIdentifier": "107010",
+                "activityIdentifier": "35",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Engine oil | Checking and topping up"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3641",
+                "quantity": 0,
+                "basenumberIdentifier": "107140",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Cap for oil filler | Removing and installing"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3642",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3643",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Removing and installing"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3644",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Cleaning"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3645",
+                "quantity": 0,
+                "basenumberIdentifier": "107010",
+                "activityIdentifier": "17",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Engine oil | Draining and filling"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3646",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "304350",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump <> Gearbox | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3647",
+                "quantity": 0,
+                "basenumberIdentifier": "T10058",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Socket XZN | ."
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3648",
+                "quantity": 0,
+                "basenumberIdentifier": "3185",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "T-bar and socket, 10 mm | ."
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3649",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "B7",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Positioning"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b364a",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Removing and installing"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b364b",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "51",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Sealing"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b364c",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Cleaning"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b364d",
+                "quantity": 0,
+                "basenumberIdentifier": "100610",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sealing flange for crankshaft <> Sump | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b364e",
+                "quantity": 0,
+                "basenumberIdentifier": "103590",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Crankshaft oil seal, on gearbox side <> Sump | Cover | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b364f",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3650",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Cleaning"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3651",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "B7",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Positioning"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3652",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Removing and installing"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3653",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3654",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "51",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Sealing"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3655",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 1",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 1 | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3656",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 1",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 1 | Removing and installing"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3657",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Partition",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Partition | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666dcaebb6664e3b3658",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Partition",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Partition | Removing and installing"
+            }
+        ],
+        "FiveSubLO":[
+            {
+                "subLopId": "6491666ecaebb6664e3b36ab",
+                "quantity": 0,
+                "basenumberIdentifier": "7000",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Set-up and prep., general | ."
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36ac",
+                "quantity": 0,
+                "basenumberIdentifier": "8300",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Lifting platform | ."
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36ad",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "606160",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Left",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom <> Front wheel housing liner | Left | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36ae",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "606160",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Right",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom <> Front wheel housing liner | Right | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36af",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Front",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Front | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36b0",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "Rear",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Rear | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36b1",
+                "quantity": 0,
+                "basenumberIdentifier": "100820",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Noise insulation, bottom | Removing and installing"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36b2",
+                "quantity": 0,
+                "basenumberIdentifier": "107110",
+                "activityIdentifier": "09",
+                "connectionCode": "907090",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "Oil level and oil temperature sender",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil level and oil temperature sender <> Wiring harness | G266 | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36b3",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Cover | Removing and installing"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36b4",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Sump <> Sump | Cover | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36b5",
+                "quantity": 0,
+                "basenumberIdentifier": "8200",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Protective pad | ."
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36b6",
+                "quantity": 0,
+                "basenumberIdentifier": "107010",
+                "activityIdentifier": "35",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Engine oil | Checking and topping up"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36b7",
+                "quantity": 0,
+                "basenumberIdentifier": "107140",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Cap for oil filler | Removing and installing"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36b8",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36b9",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Removing and installing"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36ba",
+                "quantity": 0,
+                "basenumberIdentifier": "107160",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil dipstick | Cleaning"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36bb",
+                "quantity": 0,
+                "basenumberIdentifier": "107010",
+                "activityIdentifier": "17",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Engine oil | Draining and filling"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36bc",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "304350",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump <> Gearbox | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36bd",
+                "quantity": 0,
+                "basenumberIdentifier": "T10058",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Socket XZN | ."
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36be",
+                "quantity": 0,
+                "basenumberIdentifier": "3185",
+                "activityIdentifier": "99",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "T-bar and socket, 10 mm | ."
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36bf",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "B7",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Positioning"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36c0",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Removing and installing"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36c1",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "51",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Sealing"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36c2",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Cleaning"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36c3",
+                "quantity": 0,
+                "basenumberIdentifier": "100610",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sealing flange for crankshaft <> Sump | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36c4",
+                "quantity": 0,
+                "basenumberIdentifier": "103590",
+                "activityIdentifier": "09",
+                "connectionCode": "107500",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cover",
+                    "EIBO2": "-"
+                },
+                "description": "Crankshaft oil seal, on gearbox side <> Sump | Cover | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36c5",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36c6",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "29",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Cleaning"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36c7",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "B7",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Positioning"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36c8",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Removing and installing"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36c9",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36ca",
+                "quantity": 0,
+                "basenumberIdentifier": "107200",
+                "activityIdentifier": "51",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "-",
+                    "EIBO2": "-"
+                },
+                "description": "Oil pump | Sealing"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36cb",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 1",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 1 | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36cc",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 1",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 1 | Removing and installing"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36cd",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 2",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 2 | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36ce",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 2",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 2 | Removing and installing"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36cf",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 3",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 3 | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36d0",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 3",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 3 | Removing and installing"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36d1",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 4",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 4 | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36d2",
+                "quantity": 0,
+                "basenumberIdentifier": "100130",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Cylinder 4",
+                    "EIBO2": "-"
+                },
+                "description": "Oil spray jet for piston cooling | Cylinder 4 | Removing and installing"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36d3",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "09",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Partition",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Partition | Detaching and attaching"
+            },
+            {
+                "subLopId": "6491666ecaebb6664e3b36d4",
+                "quantity": 0,
+                "basenumberIdentifier": "107500",
+                "activityIdentifier": "19",
+                "connectionCode": "-",
+                "equipment": "-",
+                "deviation": {
+                    "INFORMATION": "-",
+                    "SIDE": "-",
+                    "ML": "-",
+                    "EIBO1": "Partition",
+                    "EIBO2": "-"
+                },
+                "description": "Sump | Partition | Removing and installing"
+            }
+        ]
+      }
+
+      
+    ]
+}

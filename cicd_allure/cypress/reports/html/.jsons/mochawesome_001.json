@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2024-03-01T06:57:03.965Z",
+    "end": "2024-03-01T06:57:06.924Z",
+    "duration": 2959,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "171da9d8-c424-40b1-8b23-bb05d441bd2f",
+      "title": "",
+      "fullFile": "cypress\\e2e\\LOIS-QS-Arteon\\13_V3_Endpoints\\2_Description_V3.cy.js",
+      "file": "cypress\\e2e\\LOIS-QS-Arteon\\13_V3_Endpoints\\2_Description_V3.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "75951e65-51ab-4993-858f-f5ec1768a02d",
+          "title": "TestSuite Name: call LOIS",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Descriptions -V3",
+              "fullTitle": "TestSuite Name: call LOIS Descriptions -V3",
+              "timedOut": null,
+              "duration": 2509,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "//Reading Data from Excel sheet\nfilePath = 'cypress//e2e//Testdata//AposnfApiData.xlsx';\nsheetName = 'SmokeTest_Arteon';\ncy.task('readDataFromExcel', {\n  filePath,\n  sheetName\n}).then(rows => {\n  _labour_Operation_description.LODescription.getLOdescriptionForV3(Cypress.env(\"LOISQSEnv\"), accesstoken, rows[0].language, rows[0].Brand, rows[0].ModelCode, rows[0].MKBGroup, rows[0].GKBGroup, rows[0].BaseNo, rows[0].LONo, 0);\n  cy.get('@LOdescriptionForv3').then(response => {\n    //verify response status code\n    expect(response.status, 'Verify Status Code of response').to.be.equal(200); //Print Response duration\n    cy.log('Response.duration = ' + JSON.stringify(response.duration)); //verify response body key properties \n    //Verify response body values should not empty\n    expect(response.body.id, 'Id').not.to.be.empty;\n    expect(response.body.version, 'Version').to.be.a(\"number\");\n    expect(response.body.descriptions, 'Descriptions').not.to.be.empty; //verify response body key properties and values should not empty inside descriptions array\n    response.body.descriptions.forEach((LODesc, index) => {\n      expect(LODesc.description, 'Description').not.to.be.empty;\n      expect(LODesc.locale, 'Locale').not.to.be.empty;\n    });\n  });\n});",
+              "err": {},
+              "uuid": "ecf91bd9-f79d-43ce-a11a-94bff3f97ded",
+              "parentUUID": "75951e65-51ab-4993-858f-f5ec1768a02d",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "ecf91bd9-f79d-43ce-a11a-94bff3f97ded"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 2509,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.0.1"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "reportDir": "cypress\\reports\\html\\.jsons"
+      },
+      "version": "6.2.0"
+    }
+  }
+}

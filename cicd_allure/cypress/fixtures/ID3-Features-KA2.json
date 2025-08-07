@@ -1,0 +1,238 @@
+{
+    "tests": [
+        {
+            "Id": 0,
+            "basenumbers": "505590",
+            "labourOperationNumbers": "50559065",
+            "id": "da2e5452-79a8-4161-aba6-d57ef2e73fa6",
+            "version": 1,
+            "basenumberIdentifier": "505590",
+            "activityIdentifier": "65",
+            "description": "Rear lid | Upper part | Removing and installing parts for painting",
+            "deviations": {
+                "SIDE": "-",
+                "INFO": "-",
+                "EIBO1": "Upper part",
+                "ML": "-",
+                "EIBO2": "-"
+            },
+            "afterSalesNumber": "5559"
+        },
+        {
+            "Id": 1,
+            "Type": "SubLO",
+            "labourOperationNumbers": "50559065",
+            "SubLOLength": 15,
+            "subLopId": "649a2dc6471ea105f9db532f",
+            "quantity": 0,
+            "basenumberIdentifier": "7000",
+            "activityIdentifier": "99",
+            "connectionCode": "-",
+            "equipment": "-",
+            "deviation": {
+                "INFORMATION": "-",
+                "SIDE": "-",
+                "ML": "-",
+                "EIBO1": "-",
+                "EIBO2": "-"
+            },
+            "description": "Set-up and prep., general | ."
+        },
+        {
+            "Id": 2,
+            "Type": "CalculateWorkTimeForOneLO",
+            "labourOperationNumbers": "50559065",
+            "basenumbers": "505590",
+            "workTime": 123,
+            "effectiveWorkTime": 123,
+            "labourOperations": [
+                {
+                    "id": "fa19070d-33f6-41a9-9f55-447fd87c9717",
+                    "version": 1,
+                    "workTime": 123,
+                    "effectiveWorkTime": 123
+                }
+            ]
+        },
+        {
+            "Id": 3,
+            "Type": "searchLabourOperations",
+            "labourOperationNumbers": "50559065",
+            "afterSalesNumberinput": "5559",
+            "description": "Rear",
+            "id": "da2e5452-79a8-4161-aba6-d57ef2e73fa6",
+            "version": 1,
+            "number": "50559065",
+            "afterSalesNumber": "5559",
+            "plainDescription": "Rear lid Removing and installing parts for painting"
+        },
+        {
+            "Id": 4,
+            "Type": "FindMatches",
+            "labourOperationNumbers": "50559065",
+            "id": "da2e5452-79a8-4161-aba6-d57ef2e73fa6",
+            "version": 1,
+            "description": "Rear lid | Upper part | Removing and installing parts for painting",
+            "deviation": {
+                "SIDE": "-",
+                "INFO": "-",
+                "EIBO1": "Upper part",
+                "ML": "-",
+                "EIBO2": "-"
+            },
+            "engines": [
+                "EBJC",
+                "EBJD",
+                "EDCA",
+                "EBPA",
+                "EDCC",
+                "EBNA",
+                "EBJA"
+            ],
+            "transmissions": [
+                "UYY",
+                "UNP",
+                "TPG",
+                "UMF",
+                "UMG",
+                "THX",
+                "UYX"
+            ],
+            "features": [],
+            "rearaxles": []
+        },
+        {
+            "Id": 5,
+            "Type": "LODescription",
+            "labourOperationNumbers": "50559065",
+            "id": "da2e5452-79a8-4161-aba6-d57ef2e73fa6",
+            "version": 1,
+            "descriptions": [
+                {
+                    "description": "테일 게이트 | 상부 | 도장용 구성품 탈장착",
+                    "locale": "ko-KR"
+                },
+                {
+                    "description": "Stražnji poklopac | Gornji dio | Demontaža i montaža dijelova za lakiranje",
+                    "locale": "hr-HR"
+                },
+                {
+                    "description": "Heckklappe | 694 | 65",
+                    "locale": "bt-BR"
+                },
+                {
+                    "description": "Heckklappe | 694 | 65",
+                    "locale": "lv-LV"
+                },
+                {
+                    "description": "Achterklep | Bovenstuk | onderdelen voor spuiten uit- en inbouwen",
+                    "locale": "nl-NL"
+                },
+                {
+                    "description": "Heckklappe | 694 | 65",
+                    "locale": "ru-RU"
+                },
+                {
+                    "description": "Heckklappe | 694 | 65",
+                    "locale": "sl-SL"
+                },
+                {
+                    "description": "Csomagtérfedél | Felső rész | Alkatrészek ki- és beszerelése fényezéshez",
+                    "locale": "hu-HU"
+                },
+                {
+                    "description": "Tampa traseira | Parte superior | Remover e instalar as peças para pintura",
+                    "locale": "pt-BR"
+                },
+                {
+                    "description": "Heckklappe | Oberteil | Teile für Lackierung aus-und einbauen",
+                    "locale": "de-DE"
+                },
+                {
+                    "description": "Heckklappe | Overdel | Ut- og innmontere deler for lakkering",
+                    "locale": "nb-NO"
+                },
+                {
+                    "description": "Zadní kapota | horní díl | demontovat a namontovat díly pro lakování",
+                    "locale": "cs-CZ"
+                },
+                {
+                    "description": "Bagklap | Øverste del | af- og påmontering af dele til lakering",
+                    "locale": "da-DK"
+                },
+                {
+                    "description": "Heckklappe | Oberteil | Boya amaçlı parçaların sökülmesi ve takılması",
+                    "locale": "tr-TR"
+                },
+                {
+                    "description": "Pokrywa tylna | Górna część | części do lakierowania wymontowanie i zamontowanie",
+                    "locale": "pl-PL"
+                },
+                {
+                    "description": "tagaluuk | ülemine osa | osade eemaldamine ja paigaldamine värvimiseks",
+                    "locale": "et-EE"
+                },
+                {
+                    "description": "Zadné veko | Vrchný diel | Demontovať a zabudovať dielce na lakovanie",
+                    "locale": "sk-SK"
+                },
+                {
+                    "description": "Heckklappe | 694 | 65",
+                    "locale": "lt-LT"
+                },
+                {
+                    "description": "Portellone | Parte superiore | Smontaggio e montaggio componenti per la verniciatura",
+                    "locale": "it-IT"
+                },
+                {
+                    "description": "Baklucka | Överdel | Demontera och montera delar för lackering",
+                    "locale": "sv-SE"
+                },
+                {
+                    "description": "Portón/capó trasero | Parte superior | desmontar y montar piezas para pintar",
+                    "locale": "es-ES"
+                },
+                {
+                    "description": "リヤ リッド | 上部 | 塗装用パーツ取外し/取付け",
+                    "locale": "ja-JP"
+                },
+                {
+                    "description": "Заден капак | Горна част | Демонтиране и монтиране на части за боядисване",
+                    "locale": "bg-BG"
+                },
+                {
+                    "description": "Heckklappe | 694 | 65",
+                    "locale": "ar-SA"
+                },
+                {
+                    "description": "Πίσω καπό | Επάνω τμήμα | Εξαγωγή και τοποθέτηση ανταλλακτικών για βαφή",
+                    "locale": "el-GR"
+                },
+                {
+                    "description": "Takaluukku | yläosa | osien irrotus ja kiinnitys maalausta varten",
+                    "locale": "fi-FI"
+                },
+                {
+                    "description": "Heckklappe | 694 | 65",
+                    "locale": "mk-MK"
+                },
+                {
+                    "description": "Hayon/capot arrière | Partie supérieure | déposer et reposer les pièces pour mise en peinture",
+                    "locale": "fr-FR"
+                },
+                {
+                    "description": "Heckklappe | 694 | 65",
+                    "locale": "uk-UA"
+                },
+                {
+                    "description": "Heckklappe | 694 | 65",
+                    "locale": "ro-RO"
+                },
+                {
+                    "description": "Rear lid | Upper part | Removing and installing parts for painting",
+                    "locale": "en-GB"
+                }
+            ]
+        }
+    ]
+}
